@@ -4,4 +4,7 @@
 *.tsbuildinfo
 .env
 /generated
-.DS_STORE
+.DS_Store
+/.lh
+/.history
+
